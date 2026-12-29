@@ -1,5 +1,9 @@
 # Container Base Images
 
+<p align="center">
+	<img width="300" src="./.github/images/logo.png">
+</p>
+
 [![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 
 Container base images built with [ContainerHive](https://github.com/ContainerHive/ContainerHive).
